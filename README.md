@@ -2,6 +2,10 @@
 
 Think. Craft. Ship.
 
-My personal homepage, available in English, German and Chinese. Open `index.html` in a browser or serve the root as a static site. All artwork is local and the page needs no build step.
+My personal homepage, available in English, German and Chinese, live at https://aarick.lol/. Open `index.html` in a browser or serve the root as a static site. All artwork is local and the page needs no build step.
 
-The featured project is my [Coding Plan Value Index](https://github.com/aarick-lol/coding-plan-tracker). Place that repository in a sibling folder named `coding-plan-tracker` for direct offline navigation. When hosting both sites, serve the index at `/coding-plan-tracker/` on the same origin.
+The featured project is my [Coding Plan Value Index](https://github.com/aarick-lol/coding-plan-tracker), live at https://aarick.lol/coding-plan-tracker/. Place that repository in a sibling folder named `coding-plan-tracker` for direct offline navigation. When hosting both sites, serve the index at `/coding-plan-tracker/` on the same origin.
+
+## Publishing
+
+A push to `main` here or in coding-plan-tracker runs the same [publish workflow](.github/workflows/publish.yml). It checks out the `main` branch of both repositories. [assemble.py](.github/assemble.py) copies only the listed site files and rejects possible private data or an offline data bundle that does not match its JSON. [publish.py](.github/publish.py) checks the scripts and deploys both sites to Cloudflare Pages as one release. Afterwards it checks both repositories again and rebuilds if either changed during the run.
