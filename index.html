@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aarick — Think. Craft. Ship.</title>
+  <meta name="description" content="I'm Aarick. I build tools, run a home lab and share what I learn about coding with AI.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="home.js"></script>
+</head>
+<body id="top">
+  <header class="masthead">
+    <a class="brand" href="#top"><img src="aarick.svg" width="36" height="32" alt="">Aarick</a>
+    <nav>
+      <a class="project-link" href="#index" data-copy="nav">Project</a>
+      <a class="github" href="https://github.com/aarick-lol">GitHub <span aria-hidden="true">↗</span></a>
+      <div class="languages" role="group" aria-label="Language">
+        <button lang="en" data-lang="en" aria-pressed="true">EN</button>
+        <button lang="de" data-lang="de" aria-pressed="false">DE</button>
+        <button lang="zh-CN" data-lang="zh" aria-pressed="false">中文</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <div class="copy">
+        <h1 lang="en">Think.<br>Craft.<br><em>Ship.</em></h1>
+        <p data-copy="bio">I’m Aarick. I build tools, run a home lab and share what I learn about coding with AI.</p>
+      </div>
+      <img class="computer" src="workstation.svg" alt="" width="640" height="520" fetchpriority="high">
+    </section>
+    <section id="index" aria-labelledby="project-title">
+      <div class="project">
+        <div class="kicker" data-copy="eyebrow">Featured project</div>
+        <h2 id="project-title" lang="en">Coding Plan Value Index</h2>
+        <p data-copy="about">How far does a coding subscription go? I estimate five-hour and weekly limits from my own usage and compare what the same work would cost through an API.</p>
+        <div class="links">
+          <a class="action" id="open" href="../coding-plan-tracker/index.html#quota"><span data-copy="open">Explore the index</span> <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/aarick-lol/coding-plan-tracker"><span data-copy="source">Source code</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure hidden>
+        <div class="chart-top">
+          <h3 data-copy="chart">API cost equivalent</h3>
+          <div class="period">
+            <button data-period="full5hApiUsd" aria-pressed="false" data-copy="five">5 hours</button>
+            <button data-period="weeklyApiUsd" aria-pressed="true" data-copy="week">Week</button>
+          </div>
+        </div>
+        <div id="rows" aria-live="polite"></div>
+        <figcaption><span data-copy="note">Personal estimates in USD</span> · <time></time></figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer>
+    <span>© Aarick</span>
+    <a href="#top"><span data-copy="top">Back to top</span> ↑</a>
+  </footer>
+</body>
+</html>

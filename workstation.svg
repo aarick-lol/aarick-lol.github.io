@@ -1,0 +1,93 @@
+<svg viewBox="0 0 640 520" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="illustration">
+  <title id="illustration">Aarick’s desktop computer with a blue display, mechanical keyboard and wired mouse</title>
+  <defs>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".72" fill="#22252c"/></pattern>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="48" height="28">
+      <path d="M0 0 48 28M48 0 0 28" stroke="#71819c" stroke-width=".58" fill="none" opacity=".38"/>
+    </pattern>
+    <radialGradient id="fade"><stop offset=".48" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="vignette"><ellipse cx="320" cy="265" rx="340" ry="265" fill="url(#fade)"/></mask>
+    <pattern id="crt" width="4" height="3" patternUnits="userSpaceOnUse"><path d="M0 .5H4" stroke="#0a2378" stroke-opacity=".33"/></pattern>
+    <pattern id="grille" width="5.6" height="9" patternUnits="userSpaceOnUse"><path d="M1 0V9" stroke="#15191e" stroke-width="2.7"/></pattern>
+    <linearGradient id="glass" x2=".28" y2="1">
+      <stop stop-color="#1849cc"/><stop offset=".54" stop-color="#2667f6"/><stop offset="1" stop-color="#407xff"/>
+    </linearGradient>
+    <path id="star" d="M0-15Q.5-.5 11 0Q.5.5 0 15Q-.5.5-11 0Q-.5-.5 0-15" fill="#215ee8" stroke="#215ee8" stroke-linejoin="round" stroke-width="1.5"/>
+    <path id="cross" d="M-5 0H5M0-5V5" stroke="#657188" stroke-width="1.4"/>
+    <g id="key" stroke-width="1.1" stroke-linejoin="round">
+      <path d="M0 0H16V10H0Z" fill="#b9b9b4"/>
+      <path d="M1 0 6-4H20L16 0V10L20 6V-4" fill="#787d82"/>
+      <path d="M1 0H16V7H1Z" fill="currentColor"/>
+    </g>
+    <g id="six"><use xlink:href="#key"/><use xlink:href="#key" x="18"/><use xlink:href="#key" x="36"/><use xlink:href="#key" x="54"/><use xlink:href="#key" x="72"/><use xlink:href="#key" x="90"/></g>
+    <g id="row"><use xlink:href="#six"/><use xlink:href="#six" x="108"/></g>
+    <g id="screw" stroke-width="1.25"><circle r="3" fill="#aaaead"/><path d="M-1.6 1.6 1.6-1.6"/></g>
+    <rect id="screen" x="0" y="0" width="194" height="128" rx="19"/>
+  </defs>
+  <path fill="url(#mesh)" mask="url(#vignette)" d="M0 0H640V520H0z"/>
+  <use xlink:href="#cross" x="95" y="115"/><use xlink:href="#cross" x="506" y="49"/>
+  <use xlink:href="#cross" x="569" y="375"/><use xlink:href="#cross" x="183" y="474"/>
+  <use xlink:href="#star" transform="translate(83 188) scale(1.35)"/>
+  <use xlink:href="#star" transform="translate(58 216) scale(.65)"/>
+  <use xlink:href="#star" transform="translate(550 108) scale(.95)"/>
+  <g stroke="#131820" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Cast shadows and cables -->
+    <path fill="url(#dots)" stroke="none" d="m122 350 136-79 314 74-156 82-105 62-286-77 37-19zm278 110 76-42 71 20-72 40z"/>
+    <path stroke-width="6" d="M489 289c65 23 126-40 103-66-28-32-82 14-21 75 55 55 14 92-64 91-50 0-71 15-61 36M160 300C82 276 38 339 126 367"/>
+    <path stroke="#a2a3a0" stroke-width="1.5" d="M489 288c65 23 126-40 103-66-28-32-82 14-21 75 55 55 14 92-64 91-50 0-71 15-61 36M160 299C82 275 38 338 126 366"/>
+    <!-- Chassis -->
+    <path d="m156 337 212 58 133-66v16l-133 67-212-59z" fill="#222830"/>
+    <path d="m136 110 8-11L269 36q8-5 18-2l224 60q11 3 11 14v215q0 11-11 16l-125 63-17-2" fill="#d2d3cc"/>
+    <path d="m136 110 8-11L269 36q8-5 18-2l224 60q8 2 9 8l-137 72z" fill="#fdfcf4"/>
+    <path d="m384 173 136-71 2 219q0 13-9 17l-129 66z" fill="url(#dots)" opacity=".7" stroke="none"/>
+    <path d="m398 395 3-221q0-12-10-15L161 98" stroke-width="1.5"/>
+    <path d="m150 101 223 60q15 4 15 18v210q0 16-14 13l-225-61q-14-4-14-20V114q0-16 15-13z" fill="#f5f4eb"/>
+    <g transform="matrix(1 .27 0 1 135 97)">
+      <rect x="7" y="9" width="238" height="225" rx="10" stroke-width="1" stroke="#848780"/>
+      <path d="M12 185H241" stroke-width="1.4"/>
+      <rect x="17" y="18" width="218" height="154" rx="20" fill="#c4c5bd"/>
+      <rect x="22" y="23" width="209" height="144" rx="19" fill="#141b24"/>
+      <g transform="translate(30 31)">
+        <use xlink:href="#screen" fill="url(#glass)" stroke="none"/>
+        <path d="M11 45V24Q11 10 27 10H77" stroke="#75a4ff" stroke-width="2"/>
+        <g transform="translate(57 24) scale(.76)" fill="#fffdf3" stroke="none">
+          <path fill-rule="evenodd" d="M45.9375 6.25H59.0625L81.8991995 52.8555092A32.7388831 32.7388831 0 0 0 23.1008005 52.8555092Z M0 100 23.1008005 52.8555092A32.7388831 32.7388831 0 0 0 52.5 100Z M81.8991995 52.8555092 105 100H85.2388831V67.2611169A32.7388831 32.7388831 0 0 0 81.8991995 52.8555092Z M54.6702391 100 60.0181356 80.1929757H52.5A12.9318588 12.9318588 0 1 1 65.4318588 67.2611169V100Z"/>
+        </g>
+        <use xlink:href="#screen" fill="url(#crt)" stroke="#0a122e" stroke-width="1.3"/>
+      </g>
+      <rect x="20" y="199" width="26" height="20" rx="3" fill="#e1dfd4" stroke-width="1.7"/>
+      <circle cx="33" cy="209" r="4.7" fill="#2860ed" stroke-width="1.5"/>
+      <path d="M56 207H75M56 212H69" stroke-width="1.7"/>
+      <rect x="124" y="202" width="105" height="7" rx="3" fill="#11151b"/>
+      <path d="M202 217h21" stroke-width="4"/>
+    </g>
+    <!-- Side panel ventilation -->
+    <g transform="matrix(1 -.5 0 1 400 160)">
+      <rect x="14" y="26" width="93" height="35" rx="2" fill="url(#grille)" stroke-width="1.5"/>
+      <rect x="14" y="154" width="93" height="46" rx="2" fill="url(#grille)" stroke-width="1.5"/>
+      <use xlink:href="#screw" x="13" y="12"/><use xlink:href="#screw" x="106" y="12"/>
+      <use xlink:href="#screw" x="13" y="217"/><use xlink:href="#screw" x="106" y="217"/>
+      <path d="M80 105h22v24H80z" fill="#f6f5ea" stroke-width="1.4"/>
+      <path d="M85 111h12m-12 5h12m-12 5h7" stroke-width="1.3"/>
+    </g>
+    <path d="m238 70 107 29 30-15-107-29z" fill="#abaea9" stroke-width="1.9"/>
+    <path d="m249 73 20-10 95 26" stroke-width="3.6"/>
+    <!-- Keyboard -->
+    <path d="m31 392 278 75v14L31 406z" fill="#d6d5ca"/>
+    <path d="m309 467 78-42v14l-78 42z" fill="#999d9e"/>
+    <path d="m31 392 78-42 278 75-78 42z" fill="#faf8ef"/>
+    <g transform="matrix(1 .27 -1.02 .55 116 354)" color="#fcfbf2">
+      <use xlink:href="#key" color="#336ff8"/><use xlink:href="#row" x="18"/><use xlink:href="#key" x="234" color="#bdc3c4"/>
+      <use xlink:href="#row" y="13"/><use xlink:href="#key" x="216" y="13"/><use xlink:href="#key" x="234" y="13"/>
+      <use xlink:href="#key" y="26" color="#bdc3c4"/><use xlink:href="#row" x="18" y="26"/><use xlink:href="#key" x="234" y="26" color="#336ff8"/>
+      <use xlink:href="#row" y="39"/><use xlink:href="#key" x="216" y="39"/><use xlink:href="#key" x="234" y="39" color="#bdc3c4"/>
+      <use xlink:href="#key" y="52" color="#bdc3c4"/><use xlink:href="#key" x="18" y="52"/><use xlink:href="#key" x="36" y="52"/>
+      <use xlink:href="#key" transform="translate(54 52) scale(7.5 1)"/><use xlink:href="#key" x="180" y="52"/>
+      <use xlink:href="#key" x="198" y="52"/><use xlink:href="#key" x="216" y="52"/><use xlink:href="#key" x="234" y="52"/>
+    </g>
+    <!-- Mouse -->
+    <path d="M414 433q-13 12 0 20l32 9q13 4 24-2l22-12q12-8 5-24z" fill="#b5b6b1"/>
+    <path d="M410 437q-2-8 12-15l23-12q10-6 28-2 32 8 24 22l-30 18q-8 5-20 2l-29-8q-8-2-8-5z" fill="#faf9ef"/>
+    <path d="m427 420 55 17m-27-9 26-17" stroke-width="2"/>
+  </g>
+</svg>
