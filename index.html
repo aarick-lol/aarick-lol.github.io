@@ -7,6 +7,16 @@
   <meta name="description" content="I’m Aarick, and I lead an innovation lab. I share what I’ve learned from coding with AI and integrating it into everyday business workflows.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script>
+    // Set the theme before first paint. "cpt-theme" is shared with the Coding Plan Value Index on the same origin.
+    (function () {
+      try {
+        var saved = localStorage.getItem("cpt-theme");
+        var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      } catch (e) {}
+    })();
+  </script>
   <script defer src="home.js"></script>
 </head>
 <body id="top">
@@ -15,10 +25,16 @@
     <nav>
       <a class="project-link" href="#index" data-copy="nav">Project</a>
       <a class="github" href="https://github.com/aarick-lol">GitHub <span aria-hidden="true">↗</span></a>
-      <div class="languages" role="group" aria-label="Language">
-        <button lang="en" data-lang="en" aria-pressed="true">EN</button>
-        <button lang="de" data-lang="de" aria-pressed="false">DE</button>
-        <button lang="zh-CN" data-lang="zh" aria-pressed="false">中文</button>
+      <div class="tools">
+        <div class="languages" role="group" aria-label="Language">
+          <button lang="en" data-lang="en" aria-pressed="true">EN</button>
+          <button lang="de" data-lang="de" aria-pressed="false">DE</button>
+          <button lang="zh-CN" data-lang="zh" aria-pressed="false">中文</button>
+        </div>
+        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
       </div>
     </nav>
   </header>

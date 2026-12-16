@@ -1,12 +1,37 @@
 :root {
+  color-scheme: light;
   --ink: #11151c;
   --blue: #1756e8;
   --rule: #c9cbd0;
   --paper: #faf9f5;
+  --text: #41474f;
+  --text-soft: #53575c;
+  --caption: #41526e;
+  --tint: #eaf0fc;
+  --tint-line: #d3def3;
+  --chip: #d7e2f8;
+  --track: #d4dff5;
+  --on-solid: #fff;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   color: var(--ink);
   background: var(--paper);
   -webkit-font-smoothing: antialiased;
+}
+/* Same palette as the dark theme of the Coding Plan Value Index; --tint-line, --chip and --track are tints of its accent on --tint. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #f7f7f5;
+  --blue: #86afff;
+  --rule: #434b59;
+  --paper: #101318;
+  --text: #acb6c6;
+  --text-soft: #acb6c6;
+  --caption: #acb6c6;
+  --tint: #202f4b;
+  --tint-line: #2f4266;
+  --chip: #2a3c5d;
+  --track: #2a3c5d;
+  --on-solid: #101318;
 }
 * { box-sizing: border-box }
 body { margin: 0 auto; padding: 0 6%; max-width: 1440px }
@@ -14,13 +39,15 @@ a { color: inherit; text-decoration: none }
 button { font: inherit; border: 0; color: inherit; background: none; padding: 0; cursor: pointer }
 a:hover, button:hover { color: var(--blue) }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 4px }
-.masthead, nav, .brand, .languages, .links, .period, .chart-top, footer {
+.masthead, nav, .brand, .tools, .languages, .links, .period, .chart-top, footer {
   display: flex;
   align-items: center;
 }
 .masthead, footer, .chart-top { justify-content: space-between }
 .masthead { height: 88px; border-bottom: 1px solid var(--rule) }
 .brand { gap: 12px; font-size: 30px; letter-spacing: -.045em; font-weight: 700 }
+/* The logo is a single-colour image: flip its near-black fill to the dark theme's ink. */
+[data-theme=dark] .brand img { filter: invert(1) }
 nav { gap: clamp(20px, 3.2vw, 46px); font-size: 15px; font-weight: 500 }
 .github span { font-size: 17px }
 .languages { gap: 15px; padding-left: 29px; border-left: 1px solid var(--rule); font: 600 13px ui-monospace, Menlo, monospace }
@@ -29,6 +56,11 @@ nav { gap: clamp(20px, 3.2vw, 46px); font-size: 15px; font-weight: 500 }
 .languages [aria-pressed=true]::after {
   content: ""; position: absolute; inset: auto 0 0; height: 2px; background: currentColor;
 }
+.tools { gap: 18px }
+.theme-btn { display: grid; place-items: center; width: 32px; height: 30px }
+.theme-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
+.theme-btn .sun, [data-theme=dark] .theme-btn .moon { display: none }
+[data-theme=dark] .theme-btn .sun { display: block }
 .intro {
   display: grid;
   grid-template-columns: 44% 56%;
@@ -44,7 +76,7 @@ h1 {
   font-weight: 700;
 }
 em { color: var(--blue); font-style: normal }
-p { line-height: 1.53; color: #41474f; text-wrap: pretty; letter-spacing: -.012em }
+p { line-height: 1.53; color: var(--text); text-wrap: pretty; letter-spacing: -.012em }
 .copy p { margin-top: 32px; max-width: 425px; font-size: clamp(18px, 1.54vw, 22px) }
 .computer { display: block; width: 100%; height: auto }
 #index {
@@ -64,22 +96,22 @@ p { line-height: 1.53; color: #41474f; text-wrap: pretty; letter-spacing: -.012e
 h2 { font-size: clamp(33px, 3.45vw, 50px); line-height: 1.02; letter-spacing: -.044em; margin: 20px 0 16px; text-wrap: balance }
 .project p { font-size: 17px; max-width: 490px }
 .links { gap: 24px; margin-top: 24px; font-size: 14px; font-weight: 500; flex-wrap: wrap }
-.action { background: var(--ink); color: white; padding: 14px 19px; border-radius: 6px }
+.action { background: var(--ink); color: var(--on-solid); padding: 14px 19px; border-radius: 6px }
 .action span + span { margin-left: 14px }
-.action:hover { background: var(--blue); color: white }
-figure { background: #eaf0fc; border: 1px solid #d3def3; border-radius: 12px; padding: clamp(20px, 2.45vw, 38px) }
+.action:hover { background: var(--blue); color: var(--on-solid) }
+figure { background: var(--tint); border: 1px solid var(--tint-line); border-radius: 12px; padding: clamp(20px, 2.45vw, 38px) }
 h3 { font-size: 18px; letter-spacing: -.035em }
 .chart-top { gap: 12px; margin-bottom: 28px }
-.period { flex-shrink: 0; border-radius: 6px; background: #d7e2f8; padding: 3px }
+.period { flex-shrink: 0; border-radius: 6px; background: var(--chip); padding: 3px }
 .period button { font-size: 13px; font-weight: 500; padding: 7px 12px; border-radius: 4px }
-.period [aria-pressed=true] { color: white; background: var(--blue) }
+.period [aria-pressed=true] { color: var(--on-solid); background: var(--blue) }
 .row { display: grid; align-items: center; grid-template-columns: 120px 1fr 82px; gap: 10px; font-size: 14px }
 .row + .row { margin-top: 17px }
 .row b { font: 500 14px ui-monospace, Menlo, monospace; text-align: right }
-.bar { height: 12px; background: #d4dff5; border-radius: 2px }
+.bar { height: 12px; background: var(--track); border-radius: 2px }
 .bar::after { content: ""; display: block; width: var(--value); height: 100%; background: var(--blue); border-radius: inherit }
-figcaption { margin-top: 26px; font-size: 12px; color: #41526e }
-footer { border-top: 1px solid var(--rule); padding: 28px 0 40px; font-size: 14px; color: #53575c }
+figcaption { margin-top: 26px; font-size: 12px; color: var(--caption) }
+footer { border-top: 1px solid var(--rule); padding: 28px 0 40px; font-size: 14px; color: var(--text-soft) }
 @media (max-width: 930px) {
   #index { gap: 4%; grid-template-columns: 45% 51% }
   .row { grid-template-columns: 105px 1fr 75px; font-size: 13px }
@@ -94,6 +126,7 @@ footer { border-top: 1px solid var(--rule); padding: 28px 0 40px; font-size: 14p
   .brand img { width: 28px; height: auto }
   .project-link { display: none }
   nav { gap: 14px; font-size: 14px }
+  .tools { gap: 10px }
   .languages { gap: 12px; padding-left: 14px; font-size: 12px }
   .intro, #index { grid-template-columns: 100%; gap: 26px }
   .intro { padding: 42px 0 26px }
@@ -109,6 +142,9 @@ footer { border-top: 1px solid var(--rule); padding: 28px 0 40px; font-size: 14p
   .brand { font-size: 21px }
   .brand img { width: 24px }
   .languages { gap: 9px; padding-left: 10px }
+  .tools { gap: 6px }
+  .theme-btn { width: 26px }
+  .theme-btn svg { width: 18px; height: 18px }
   nav { gap: 10px; font-size: 13px }
   figure { padding: 16px }
   .chart-top { flex-wrap: wrap }
