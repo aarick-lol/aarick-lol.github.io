@@ -2,19 +2,19 @@
 
 const copy = {
   en: {
-    nav: "Project", language: "Language", bio: "I’m Aarick. I build tools, run a home lab and share what I learn about coding with AI.",
+    nav: "Project", language: "Language", bio: "I’m Aarick, and I lead an innovation lab. I share what I’ve learned from coding with AI and integrating it into everyday business workflows.",
     eyebrow: "Featured project", about: "How far does a coding subscription go? I estimate five-hour and weekly limits from my own usage and compare what the same work would cost through an API.",
     open: "Explore the index", source: "Source code", chart: "API cost equivalent", five: "5 hours", week: "Week",
     note: "Personal estimates in USD", top: "Back to top"
   },
   de: {
-    nav: "Projekt", language: "Sprache", bio: "Ich bin Aarick. Ich entwickle Tools, betreibe ein Homelab und teile meine Erfahrungen beim Programmieren mit KI.",
+    nav: "Projekt", language: "Sprache", bio: "Ich bin Aarick und leite ein Innovationslabor. Hier zeige ich, wie ich mit KI programmiere und was sich beim Einsatz von KI im Unternehmen bewährt hat.",
     eyebrow: "Im Fokus", about: "Wie weit komme ich mit einem KI-Abo? Anhand meiner eigenen Nutzung schätze ich die Limits für fünf Stunden und für eine Woche. Dann rechne ich aus, was dieselbe Arbeit über die API kosten würde.",
     open: "Zum Index", source: "Quellcode", chart: "API-Gegenwert", five: "5 Std.", week: "Woche",
     note: "Persönliche Schätzung in USD", top: "Nach oben"
   },
   zh: {
-    nav: "项目", language: "语言", bio: "我是 Aarick。我在家搭实验室，给自己写工具，也分享用 AI 编程时的经验和踩过的坑。",
+    nav: "项目", language: "语言", bio: "我是 Aarick，负责一个创新实验室，这里分享我用 AI 编程和 AI 企业落地的实战与心得。",
     eyebrow: "精选项目", about: "一份 AI 编程订阅到底能用多久？我根据自己的使用记录，估算各套餐的五小时和每周额度，再算算同样的工作用 API 要花多少钱。",
     open: "查看完整指数", source: "查看源码", chart: "等值 API 费用", five: "五小时", week: "一周",
     note: "个人估算，单位为美元", top: "回到顶部"
