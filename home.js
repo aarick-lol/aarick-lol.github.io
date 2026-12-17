@@ -16,7 +16,7 @@ const copy = {
     theme: "Farbschema wechseln", light: "Hell", dark: "Dunkel"
   },
   zh: {
-    nav: "项目", language: "语言", bio: "我是 Aarick，负责一个创新实验室，这里分享我用 AI 编程和 AI 企业落地的实战与心得。",
+    nav: "项目", language: "语言", bio: "我是 Aarick，某欧洲不知名创新实验室负责人，这里分享我用 AI 编程和 AI 企业落地的实战与心得。",
     eyebrow: "精选项目", projectTitle: "Coding Plan 性价比跟踪", about: "各家 20 刀档位的 Coding Plan 究竟有多慷慨？每家的周限制包括了几次 5 小时限制的量？5 小时限制究竟能跑几个任务？这个测试选取每家的主力模型，根据实际使用情况，把额度折算成可完成的任务数和官网 API token 价格，一张图看清实测结果，官方重置额度也计算在内。每周持续更新、长期跟踪记录，看看哪家 Coding Plan 更划算。",
     open: "查看完整对比", source: "查看源码", chart: "等值 API 费用", five: "五小时", week: "一周",
     note: "个人估算，单位为美元", top: "回到顶部",
