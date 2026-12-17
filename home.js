@@ -3,22 +3,22 @@
 const copy = {
   en: {
     nav: "Project", language: "Language", bio: "I’m Aarick, and I lead an innovation lab. I share what I’ve learned from coding with AI and integrating it into everyday business workflows.",
-    eyebrow: "Featured project", about: "How far does a coding subscription go? I estimate five-hour and weekly limits from my own usage and compare what the same work would cost through an API.",
-    open: "Explore the index", source: "Source code", chart: "API cost equivalent", five: "5 hours", week: "Week",
+    eyebrow: "Featured project", projectTitle: "Coding Plan Value Tracker", about: "How generous are the $20-tier coding plans? How many 5-hour limits fit inside each plan's weekly limit? And how many tasks can one 5-hour limit actually run? Using each provider's main model, this tracker turns real usage—including official quota resets—into usable tasks and official API token prices in one chart. Updated every week for long-term tracking to see which coding plan is a better deal.",
+    open: "See full comparison", source: "Source code", chart: "API cost equivalent", five: "5 hours", week: "Week",
     note: "Personal estimates in USD", top: "Back to top",
     theme: "Toggle color theme", light: "Light", dark: "Dark"
   },
   de: {
     nav: "Projekt", language: "Sprache", bio: "Ich bin Aarick und leite ein Innovationslabor. Hier zeige ich, wie ich mit KI programmiere und was sich beim Einsatz von KI im Unternehmen bewährt hat.",
-    eyebrow: "Im Fokus", about: "Wie weit komme ich mit einem KI-Abo? Anhand meiner eigenen Nutzung schätze ich die Limits für fünf Stunden und für eine Woche. Dann rechne ich aus, was dieselbe Arbeit über die API kosten würde.",
-    open: "Zum Index", source: "Quellcode", chart: "API-Gegenwert", five: "5 Std.", week: "Woche",
+    eyebrow: "Im Fokus", projectTitle: "Coding-Plan-Wert-Tracker", about: "Wie großzügig sind die 20-Dollar-Coding-Pläne wirklich? Wie viele 5-Stunden-Limits passen in jedes Wochenlimit? Und wie viele Aufgaben schafft ein einzelnes 5-Stunden-Limit? Dieser Test nutzt jeweils das Hauptmodell jedes Anbieters und rechnet reale Nutzung – inklusive offizieller Kontingent-Resets – in einer Grafik in nutzbare Aufgaben und offizielle API-Token-Preise um. Jede Woche aktualisiert und langfristig dokumentiert, um zu sehen, welcher Coding-Plan sich mehr lohnt.",
+    open: "Zum Vergleich", source: "Quellcode", chart: "API-Gegenwert", five: "5 Std.", week: "Woche",
     note: "Persönliche Schätzung in USD", top: "Nach oben",
     theme: "Farbschema wechseln", light: "Hell", dark: "Dunkel"
   },
   zh: {
     nav: "项目", language: "语言", bio: "我是 Aarick，负责一个创新实验室，这里分享我用 AI 编程和 AI 企业落地的实战与心得。",
-    eyebrow: "精选项目", about: "一份 AI 编程订阅到底能用多久？我根据自己的使用记录，估算各套餐的五小时和每周额度，再算算同样的工作用 API 要花多少钱。",
-    open: "查看完整指数", source: "查看源码", chart: "等值 API 费用", five: "五小时", week: "一周",
+    eyebrow: "精选项目", projectTitle: "Coding Plan 性价比跟踪", about: "各家 20 刀档位的 Coding Plan 究竟有多慷慨？每家的周限制包括了几次 5 小时限制的量？5 小时限制究竟能跑几个任务？这个测试选取每家的主力模型，根据实际使用情况，把额度折算成可完成的任务数和官网 API token 价格，一张图看清实测结果，官方重置额度也计算在内。每周持续更新、长期跟踪记录，看看哪家 Coding Plan 更划算。",
+    open: "查看完整对比", source: "查看源码", chart: "等值 API 费用", five: "五小时", week: "一周",
     note: "个人估算，单位为美元", top: "回到顶部",
     theme: "切换配色", light: "浅色", dark: "深色"
   }

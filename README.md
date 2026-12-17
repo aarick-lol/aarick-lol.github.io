@@ -2,9 +2,9 @@
 
 Think. Craft. Ship.
 
-My personal homepage, available in English, German and Chinese, live at https://aarick.lol/. The language defaults to English. A light and a dark theme share their palette with the Coding Plan Value Index: the page follows the system setting until you pick one with the toggle in the header, and the choice carries over to the index. Open `index.html` in a browser or serve the root as a static site. All artwork is local and the page needs no build step.
+My personal homepage, available in English, German and Chinese, live at https://aarick.lol/. The language defaults to English. A light and a dark theme share their palette with the coding plan tracker: the page follows the system setting until you pick one with the toggle in the header, and the choice carries over to the tracker. Open `index.html` in a browser or serve the root as a static site. All artwork is local and the page needs no build step.
 
-The featured project is my [Coding Plan Value Index](https://github.com/aarick-lol/coding-plan-tracker), live at https://aarick.lol/coding-plan-tracker/. Place that repository in a sibling folder named `coding-plan-tracker` for direct offline navigation. When hosting both sites, serve the index at `/coding-plan-tracker/` on the same origin.
+The featured project is my [Coding Plan Value Tracker](https://github.com/aarick-lol/coding-plan-tracker), live at https://aarick.lol/coding-plan-tracker/. Place that repository in a sibling folder named `coding-plan-tracker` for direct offline navigation. When hosting both sites, serve the tracker at `/coding-plan-tracker/` on the same origin.
 
 ## Publishing
 
