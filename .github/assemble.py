@@ -6,7 +6,7 @@ import subprocess
 
 FILES = {
     "homepage": ("index.html", "home.js", "style.css", "workstation.svg", "aarick.svg", "favicon.svg"),
-    "coding-plan-tracker": ("index.html", "app.js", "styles.css", "favicon.svg",
+    "coding-plan-tracker": ("index.html", "app.js", "optimizer.js", "optimizer-view.js", "styles.css", "favicon.svg",
                             "i18n/en.js", "i18n/de.js", "i18n/zh.js", "i18n/runtime.js",
                             "data/latest.js", "data/latest.json", "data/history.json"),
 }
