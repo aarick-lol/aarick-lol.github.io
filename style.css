@@ -17,7 +17,7 @@
   background: var(--paper);
   -webkit-font-smoothing: antialiased;
 }
-/* Same palette as the dark theme of the Coding Plan Value Index; --tint-line, --chip and --track are tints of its accent on --tint. */
+/* Same palette as the dark theme of the Coding Plan Value Comparison; --tint-line, --chip and --track are tints of its accent on --tint. */
 :root[data-theme="dark"] {
   color-scheme: dark;
   --ink: #f7f7f5;
